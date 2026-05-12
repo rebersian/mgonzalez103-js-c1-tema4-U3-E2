@@ -7,3 +7,4 @@ import FormularioPedidos from './components/FormularioPedidos.vue';
     <FormularioPedidos />
   </main>
 </template>
+<style scoped></style>
